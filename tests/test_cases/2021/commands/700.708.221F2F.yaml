@@ -4,5 +4,5 @@ test_cases:
     TACOMA_FLI: 10.98039
   response: 70804621F2F1C
 - expected_values:
-    TACOMA_FLI: 45.09804
-  response: 70804621F2F73
+    TACOMA_FLI: 90.98039
+  response: 70804621F2FE8
