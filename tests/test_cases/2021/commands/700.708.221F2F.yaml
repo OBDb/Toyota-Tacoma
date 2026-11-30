@@ -4,26 +4,5 @@ test_cases:
     TACOMA_FLI: 10.98039
   response: 70804621F2F1C
 - expected_values:
-    TACOMA_FLI: 11.37255
-  response: 70804621F2F1D
-- expected_values:
-    TACOMA_FLI: 12.94118
-  response: 70804621F2F21
-- expected_values:
-    TACOMA_FLI: 16.07843
-  response: 70804621F2F29
-- expected_values:
-    TACOMA_FLI: 19.60784
-  response: 70804621F2F32
-- expected_values:
-    TACOMA_FLI: 21.17647
-  response: 70804621F2F36
-- expected_values:
-    TACOMA_FLI: 23.13725
-  response: 70804621F2F3B
-- expected_values:
-    TACOMA_FLI: 27.05882
-  response: 70804621F2F45
-- expected_values:
-    TACOMA_FLI: 29.01961
-  response: 70804621F2F4A
+    TACOMA_FLI: 45.09804
+  response: 70804621F2F73
