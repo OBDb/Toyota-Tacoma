@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     RPM: 800.75
   response: 7E804410C0C83
+- expected_values:
+    RPM: 1535.75
+  response: 7E804410C17FF

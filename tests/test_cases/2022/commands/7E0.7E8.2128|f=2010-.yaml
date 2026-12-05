@@ -21,3 +21,12 @@ test_cases:
 - expected_values:
     TACOMA_ODO: 46835
   response: 7E805612800B6F3
+- expected_values:
+    TACOMA_ODO: 47451
+  response: 7E805612800B95B
+- expected_values:
+    TACOMA_ODO: 47452
+  response: 7E805612800B95C
+- expected_values:
+    TACOMA_ODO: 47454
+  response: 7E805612800B95E
