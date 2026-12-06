@@ -22,11 +22,11 @@ test_cases:
 - expected_values:
     TACOMA_TT_1: 20
     TACOMA_TT_2: 20
-    TACOMA_TT_3: 23
+    TACOMA_TT_3: 22
     TACOMA_TT_4: 23
   response: |-
     7582A10086210043C3C
-    7582A213F3F00000000
+    7582A213E3F00000000
 - expected_values:
     TACOMA_TT_1: 37
     TACOMA_TT_2: 38
@@ -45,17 +45,17 @@ test_cases:
     7582A21505000000000
 - expected_values:
     TACOMA_TT_1: 43
-    TACOMA_TT_2: 42
-    TACOMA_TT_3: 41
-    TACOMA_TT_4: 39
-  response: |-
-    7582A10086210045352
-    7582A21514F00000000
-- expected_values:
-    TACOMA_TT_1: 43
     TACOMA_TT_2: 44
     TACOMA_TT_3: 42
     TACOMA_TT_4: 41
   response: |-
     7582A10086210045354
     7582A21525100000000
+- expected_values:
+    TACOMA_TT_1: 44
+    TACOMA_TT_2: 42
+    TACOMA_TT_3: 42
+    TACOMA_TT_4: 44
+  response: |-
+    7582A10086210045452
+    7582A21525400000000
