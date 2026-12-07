@@ -1,8 +1,8 @@
 command_id: 701.709.221627|f=2013-
 test_cases:
 - expected_values:
-    TACOMA_TF1_PAN: 60.8
-  response: '709056216273800'
+    TACOMA_TF1_PAN: 59
+  response: '709056216273700'
 - expected_values:
     TACOMA_TF1_PAN: 221
   response: '709056216279100'
