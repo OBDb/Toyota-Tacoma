@@ -1,8 +1,8 @@
 command_id: 700.708.221F5C|f=2013-
 test_cases:
 - expected_values:
-    TACOMA_EOT_V2: 17
-  response: 70804621F5C39
+    TACOMA_EOT_V2: 16
+  response: 70804621F5C38
 - expected_values:
     TACOMA_EOT_V2: 108
   response: 70804621F5C94
