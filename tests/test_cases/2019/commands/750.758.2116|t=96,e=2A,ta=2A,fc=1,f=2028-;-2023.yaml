@@ -20,10 +20,10 @@ test_cases:
     7582A10076116000000
     7582A214F0000000000
 - expected_values:
-    TACOMA_TIRE_T_RR: 42
+    TACOMA_TIRE_T_RR: 41
   response: |-
     7582A10076116000000
-    7582A21520000000000
+    7582A21510000000000
 - expected_values:
     TACOMA_TIRE_T_RL: 21
   response: |-
