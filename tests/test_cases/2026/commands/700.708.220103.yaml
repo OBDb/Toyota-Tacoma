@@ -9,10 +9,10 @@ test_cases:
     TACOMA_ENG_ODO_UNIT: MI
   response: 7080762010302004F00
 - expected_values:
-    TACOMA_ENG_ODO_RAW: 20478
-    TACOMA_ENG_ODO_UNIT: MI
-  response: 7080762010302004FFE
-- expected_values:
     TACOMA_ENG_ODO_RAW: 23303
     TACOMA_ENG_ODO_UNIT: MI
   response: 7080762010302005B07
+- expected_values:
+    TACOMA_ENG_ODO_RAW: 23551
+    TACOMA_ENG_ODO_UNIT: MI
+  response: 7080762010302005BFF
