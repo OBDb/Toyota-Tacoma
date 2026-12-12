@@ -42,11 +42,11 @@ test_cases:
     7582A21504B00000000
 - expected_values:
     TACOMA_TT_1: 37
-    TACOMA_TT_2: 38
+    TACOMA_TT_2: 37
     TACOMA_TT_3: 39
     TACOMA_TT_4: 40
   response: |-
-    7582A10086210044D4E
+    7582A10086210044D4D
     7582A214F5000000000
 - expected_values:
     TACOMA_TT_1: 43
