@@ -24,6 +24,12 @@ test_cases:
     7582A22000000000000
 - expected_values:
     TACOMA_TP_3: 37.69697
+  response: |-
+    7582A100D6210050000
+    7582A21000000B30000
+    7582A22000000000000
+- expected_values:
+    TACOMA_TP_3: 37.69697
     TACOMA_TP_4: 37.21212
   response: |-
     7582A100D6210050000
