@@ -1,14 +1,14 @@
 command_id: 7E0.013E
 test_cases:
 - expected_values:
-    CATEMP12: 49.2
-  response: 7E804413E037C
+    CATEMP12: 44.6
+  response: 7E804413E034E
 - expected_values:
     CATEMP12: 88
   response: 7E804413E0500
 - expected_values:
-    CATEMP12: 267.1
-  response: 7E804413E0BFF
+    CATEMP12: 190.3
+  response: 7E804413E08FF
 - expected_values:
     CATEMP12: 988
   response: 7E804413E2828
