@@ -225,6 +225,7 @@ supported_commands_by_ecu:
   - 7E6.7EE.010C
   - 7E6.7EE.010D
   - 7E6.7EE.0111
+  - 7E6.7EE.0131
 unsupported_commands_by_ecu:
   "700":
   - 700.708.221043:TACOMA_EWP_RPM,TACOMA_EWP_TARGET_VSS
@@ -458,7 +459,6 @@ unsupported_commands_by_ecu:
   - 7E6.7EE.0101
   - 7E6.7EE.0121
   - 7E6.7EE.0130
-  - 7E6.7EE.0131
   - 7E6.7EE.0146
   - 7E6.7EE.014D
   - 7E6.7EE.014E
