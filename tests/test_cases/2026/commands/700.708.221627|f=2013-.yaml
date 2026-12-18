@@ -1,8 +1,8 @@
 command_id: 700.708.221627|f=2013-
 test_cases:
 - expected_values:
-    TACOMA_ATF_T_PAN_V3: 7.5
-  response: 708056216272F80
+    TACOMA_ATF_T_PAN_V3: 3.75
+  response: 708056216272BC0
 - expected_values:
     TACOMA_ATF_T_PAN_V3: 11.875
   response: '7080562162733E0'
