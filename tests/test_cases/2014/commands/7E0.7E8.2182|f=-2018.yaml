@@ -5,9 +5,9 @@ test_cases:
     TACOMA_ATF_TQC_T: 11.875
   response: 7E806618235C033E0
 - expected_values:
-    TACOMA_ATF_PAN_T: 14.375
+    TACOMA_ATF_PAN_T: 13.75
     TACOMA_ATF_TQC_T: 15
-  response: '7E806618236603700'
+  response: 7E806618235C03700
 - expected_values:
     TACOMA_ATF_PAN_T: 15
     TACOMA_ATF_TQC_T: 13.125
