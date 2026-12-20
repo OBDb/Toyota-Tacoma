@@ -31,11 +31,11 @@ test_cases:
     TACOMA_YAW: 25
   response: 7B80761470F08998914
 - expected_values:
-    TACOMA_LAT_G: -0.22
-    TACOMA_LNG_G: 0.08
-    TACOMA_STEERING_ANGLE: -344.6
-    TACOMA_YAW: -23
-  response: 7B8076147F50469728A
+    TACOMA_LAT_G: -0.12
+    TACOMA_LNG_G: -0.02
+    TACOMA_STEERING_ANGLE: -411.7
+    TACOMA_YAW: -25
+  response: 7B8076147FAFF676FEB
 - expected_values:
     TACOMA_LAT_G: -0.02
     TACOMA_LNG_G: 0
