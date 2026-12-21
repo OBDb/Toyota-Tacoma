@@ -27,9 +27,9 @@ test_cases:
 - expected_values:
     TACOMA_LAT_G: 0
     TACOMA_LNG_G: -0.02
-    TACOMA_STEERING_ANGLE: 540.8
-    TACOMA_YAW: -3
-  response: 7B807614700FF7D9520
+    TACOMA_STEERING_ANGLE: -131.1
+    TACOMA_YAW: -8
+  response: 7B807614700FF787AE1
 - expected_values:
     TACOMA_LAT_G: 0.02
     TACOMA_LNG_G: 0
@@ -43,11 +43,11 @@ test_cases:
     TACOMA_YAW: 23
   response: 7B807614709FA9796E5
 - expected_values:
-    TACOMA_LAT_G: -0.26
-    TACOMA_LNG_G: -0.08
-    TACOMA_STEERING_ANGLE: -232.9
-    TACOMA_YAW: -24
-  response: 7B8076147F3FC6876E7
+    TACOMA_LAT_G: -0.24
+    TACOMA_LNG_G: 0.12
+    TACOMA_STEERING_ANGLE: -291.8
+    TACOMA_YAW: -32
+  response: 7B8076147F40660749A
 - expected_values:
     TACOMA_LAT_G: -0.02
     TACOMA_LNG_G: 0
