@@ -1,8 +1,8 @@
 command_id: 700.708.221F2F
 test_cases:
 - expected_values:
-    TACOMA_FLI: 10.98039
-  response: 70804621F2F1C
+    TACOMA_FLI: 6.66667
+  response: 70804621F2F11
 - expected_values:
     TACOMA_FLI: 90.98039
   response: 70804621F2FE8
