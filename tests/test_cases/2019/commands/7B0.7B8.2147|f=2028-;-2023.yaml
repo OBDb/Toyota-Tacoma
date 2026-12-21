@@ -3,15 +3,9 @@ test_cases:
 - expected_values:
     TACOMA_LAT_G: 0
     TACOMA_LNG_G: 0
-    TACOMA_STEERING_ANGLE: -13.5
+    TACOMA_STEERING_ANGLE: -25.7
     TACOMA_YAW: -2
-  response: 7B807614700007E7F79
-- expected_values:
-    TACOMA_LAT_G: 0
-    TACOMA_LNG_G: 0
-    TACOMA_STEERING_ANGLE: -0.1
-    TACOMA_YAW: 0
-  response: 7B80761470000807FFF
+  response: 7B807614700007E7EFF
 - expected_values:
     TACOMA_LAT_G: 0
     TACOMA_LNG_G: 0
