@@ -11,6 +11,12 @@ test_cases:
     7B810096105797C03EC
     7B8210000C300000000
 - expected_values:
+    TACOMA_DECEL: -0.07129
+    TACOMA_DECEL_2: 0.07129
+  response: |-
+    7B8100961057F800332
+    7B82100005F00000000
+- expected_values:
     TACOMA_DECEL: 0.07129
     TACOMA_DECEL_2: -0.21388
   response: |-
