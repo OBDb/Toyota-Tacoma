@@ -4,6 +4,9 @@ test_cases:
     TACOMA_FUEL_PUMP_DUTY_RATIO: 212.92683
   response: 7080562106A0DA4
 - expected_values:
+    TACOMA_FUEL_PUMP_DUTY_RATIO: 217.31707
+  response: 7080562106A0DEC
+- expected_values:
     TACOMA_FUEL_PUMP_DUTY_RATIO: 236.34146
   response: 7080562106A0F24
 - expected_values:

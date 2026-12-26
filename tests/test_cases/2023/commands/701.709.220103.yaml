@@ -5,6 +5,10 @@ test_cases:
     TACOMA_ODO_701_UNIT: KM
   response: 709076201030100F64E
 - expected_values:
+    TACOMA_ODO_701_RAW: 20295
+    TACOMA_ODO_701_UNIT: MI
+  response: 7090762010302004F47
+- expected_values:
     TACOMA_ODO_701_RAW: 72262
     TACOMA_ODO_701_UNIT: MI
   response: 7090762010302011A46
