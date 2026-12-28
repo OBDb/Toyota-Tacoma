@@ -1,0 +1,16 @@
+command_id: 7E0.0170
+test_cases:
+- expected_values:
+    BP_A_ACT: 104.875
+    BP_A_ACT_SUP: 1
+    BP_A_CMD: 104.625
+    BP_A_CMD_SUP: 1
+    BP_A_SUP: 0
+    BP_B_ACT: 0
+    BP_B_ACT_SUP: 0
+    BP_B_CMD: 0
+    BP_B_CMD_SUP: 0
+    BP_B_SUP: 0
+  response: |-
+    7E8100C4170030D140D
+    7E8211C000000000000
