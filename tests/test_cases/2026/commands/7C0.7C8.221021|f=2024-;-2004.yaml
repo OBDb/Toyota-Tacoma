@@ -4,8 +4,8 @@ test_cases:
     TACOMA_BATTERY_VOLTAGE_7C0: null
   response: 7C80462102100
 - expected_values:
-    TACOMA_BATTERY_VOLTAGE_7C0: 12.5
-  response: 7C8046210217D
+    TACOMA_BATTERY_VOLTAGE_7C0: 12.1
+  response: 7C80462102179
 - expected_values:
     TACOMA_BATTERY_VOLTAGE_7C0: 14.4
   response: 7C80462102190
