@@ -1220,7 +1220,10 @@
 { "hdr": "7E0", "rax": "7E8", "cmd": {"21": "D3"}, "freq": 0.25, "dbgfilter": { "to": 2004, "years": [2006, 2007], "from": 2009 },
   "signals": [
     {"id": "TACOMA_CRUISE_CTRL_SPD", "path": "Movement", "fmt": {"bix": 8,  "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Cruise control speed", "suggestedMetric": "cruiseSetSpeed"},
-    {"id": "TACOMA_CRUISE_CTRL_ON",  "path": "Engine",   "fmt": {"bix": 25, "len": 1, "max": 1,   "unit": "offon"             }, "name": "Cruise control on"}
+    {"id": "TACOMA_CRUISE_CTRL_ON",  "path": "Engine",   "fmt": {"bix": 25, "len": 1, "max": 1,   "unit": "offon"             }, "name": "Cruise control on"},
+    {"id": "TACOMA_CRUISE_RESUME", "path": "Control", "fmt": {"bix": 28, "len": 1, "max": 1, "unit": "offon" }, "name": "Cruise control resume switch"},
+    {"id": "TACOMA_CRUISE_SET",    "path": "Control", "fmt": {"bix": 27, "len": 1, "max": 1, "unit": "offon" }, "name": "Cruise control set switch"},
+    {"id": "TACOMA_CRUISE_CANCEL", "path": "Control", "fmt": {"bix": 26, "len": 1, "max": 1, "unit": "offon" }, "name": "Cruise control cancel switch"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"21": "D9"}, "freq": 5, "dbgfilter": { "to": 2004, "years": [2006, 2007], "from": 2009 },
   "signals": [
