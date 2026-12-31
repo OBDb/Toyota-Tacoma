@@ -31,6 +31,12 @@ test_cases:
     TACOMA_YAW: 22
   response: 7B807614703FE96999A
 - expected_values:
+    TACOMA_LAT_G: 0.28
+    TACOMA_LNG_G: 0.02
+    TACOMA_STEERING_ANGLE: 241.2
+    TACOMA_YAW: 24
+  response: 7B80761470E0198896C
+- expected_values:
     TACOMA_LAT_G: -0.42
     TACOMA_LNG_G: -0.2
     TACOMA_STEERING_ANGLE: -579.5
