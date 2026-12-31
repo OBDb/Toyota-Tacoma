@@ -1231,7 +1231,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"21": "DA"}, "freq": 1, "dbgfilter": { "to": 2004, "years": [2006, 2007], "from": 2009 },
   "signals": [
-    {"id": "TACOMA_GEAR_V2_7E0", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Current gear"}
+    {"id": "TACOMA_GEAR_V2_7E0", "path": "Transmission", "fmt": { "bix": 4, "len": 4, "max": 15, "unit": "scalar" }, "name": "Forward gear"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "DD"}, "freq": 1,
   "signals": [
